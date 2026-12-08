@@ -55,6 +55,25 @@
 
             <hr class="border-secondary border-opacity-50 my-3">
 
+            <div class="mb-4 text-white">
+                <h5 class="fw-bold text-info">Popis skriptů a parametrů</h5>
+                <p>
+                    Kategorie DISCOVERY obsahuje NSE skripty zaměřené na 
+                    získávání podrobnějších informací o testovaném zařízení 
+                    a jeho síťových službách. Umožňuje identifikovat verze 
+                    aplikací, podporované kryptografické algoritmy, dostupné 
+                    webové prostředky a sdílené síťové prostředky.
+                    Získané informace mohou sloužit jako podklad pro další 
+                    bezpečnostní analýzu.
+                </p>
+                <ul>
+                    <li><code>sudo</code> – spuštění Nmapu s oprávněním správce.</li>
+                    <li><code>--script=discovery</code> – výběr NSE skriptů z kategorie DISCOVERY.</li>
+                    <li><code>-oA</code> – uložení výsledků do formátů NMAP, XML a GNMAP.</li>
+                    <li><code>192.168.56.10 / 192.168.56.30</code> – IP adresa testovaného zařízení.</li>
+                </ul>
+            </div>
+
             <div class="mb-4">
                 <div class="d-flex justify-content-between align-items-center mb-2">
                     <h5 class="fw-bold text-warning mb-0"><i class="bi bi-shield-lock-fill me-2"></i>Test #1: Průzkumný sken DISCOVERY (Metasploitable 2 - 192.168.56.10)</h5>
@@ -156,8 +175,6 @@
             <a href="default.html" id="prevBtn" class="btn btn-outline-info nav-arrow">
                 <i class="bi bi-arrow-left"></i>
             </a>
-
-            <span class="text-muted small">Šipky na klávesnici (&#8592; / &#8594;)</span>
 
             <a href="exploit.html" id="nextBtn" class="btn btn-outline-info nav-arrow">
                 <i class="bi bi-arrow-right"></i>

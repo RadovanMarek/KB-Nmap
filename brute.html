@@ -54,6 +54,25 @@
             </div>
 
             <hr class="border-secondary border-opacity-50 my-3">
+            <div class="mb-4 text-white">
+                <h5 class="fw-bold text-info">Popis skriptů a parametrů</h5>
+                <p>
+                    Kategorie BRUTE obsahuje NSE skripty určené k testování 
+                    odolnosti autentizačních mechanismů proti hádání 
+                    přihlašovacích údajů. V tomto testu jsou použity skripty 
+                    ftp-brute a ssh-brute, které ověřují zabezpečení služeb 
+                    FTP a SSH.
+                </p>
+                <ul>
+                    <li><code>sudo</code> – spuštění Nmapu s oprávněním správce.</li>
+                    <li><code>-p 21</code> – omezení skenování na port služby FTP.</li>
+                    <li><code>-p 21,22</code> – omezení skenování na porty FTP a SSH.</li>
+                    <li><code>--script ftp-brute</code> – test odolnosti autentizace služby FTP.</li>
+                    <li><code>--script ftp-brute,ssh-brute</code> – výběr skriptů pro testování autentizace FTP a SSH.</li>
+                    <li><code>-oA</code> – uložení výsledků do formátů NMAP, XML a GNMAP.</li>
+                    <li><code>192.168.56.10 / 192.168.56.30</code> – IP adresa testovaného zařízení.</li>
+                </ul>
+            </div>
 
             <div class="mb-4">
                 <div class="d-flex justify-content-between align-items-center mb-2">
@@ -137,8 +156,6 @@
             <a href="auth.html" id="prevBtn" class="btn btn-outline-info nav-arrow">
                 <i class="bi bi-arrow-left"></i>
             </a>
-
-            <span class="text-muted small">Šipky na klávesnici (&#8592; / &#8594;)</span>
 
             <a href="default.html" id="nextBtn" class="btn btn-outline-info nav-arrow">
                 <i class="bi bi-arrow-right"></i>

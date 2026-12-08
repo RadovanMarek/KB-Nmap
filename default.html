@@ -55,6 +55,23 @@
 
             <hr class="border-secondary border-opacity-50 my-3">
 
+            <div class="mb-4 text-white">
+                <h5 class="fw-bold text-info">Popis skriptů a parametrů</h5>
+                <p>
+                    Kategorie DEFAULT představuje výchozí sadu NSE skriptů 
+                    určených k získání základních informací o síťových službách 
+                    a jejich zabezpečení. Skripty mohou získávat informace 
+                    o autentizaci, SSL/TLS certifikátech, konfiguraci služeb
+                    a operačním systému testovaného zařízení.
+                </p>
+                <ul>
+                    <li><code>sudo</code> – spuštění Nmapu s oprávněním správce.</li>
+                    <li><code>-sC</code> – spuštění výchozí sady NSE skriptů, ekvivalent parametru <code>--script=default</code>.</li>
+                    <li><code>-oA</code> – uložení výsledků do formátů NMAP, XML a GNMAP.</li>
+                    <li><code>192.168.56.10 / 192.168.56.30</code> – IP adresa testovaného zařízení.</li>
+                </ul>
+            </div>
+
             <div class="mb-4">
                 <div class="d-flex justify-content-between align-items-center mb-2">
                     <h5 class="fw-bold text-warning mb-0"><i class="bi bi-shield-lock-fill me-2"></i>Test #1: Výchozí sken -sC (Metasploitable 2 - 192.168.56.10)</h5>
@@ -220,8 +237,6 @@
             <a href="brute.html" id="prevBtn" class="btn btn-outline-info nav-arrow">
                 <i class="bi bi-arrow-left"></i>
             </a>
-
-            <span class="text-muted small">Šipky na klávesnici (&#8592; / &#8594;)</span>
 
             <a href="discovery.html" id="nextBtn" class="btn btn-outline-info nav-arrow">
                 <i class="bi bi-arrow-right"></i>
